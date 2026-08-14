@@ -1,3 +1,6 @@
+
+</think>
+
 # vite-plugin-version
 
 [![NPM version](https://img.shields.io/npm/v/vite-plugin-version?color=a1b858&label=)](https://www.npmjs.com/package/vite-plugin-version)
@@ -37,6 +40,16 @@ export default defineConfig({
   ],
 })
 
+```
+
+You can also pass options to customize the behavior:
+
+```ts
+versionPlugin({
+  packageJsonPath: './custom/package.json',
+  field: 'version',
+  fileName: 'my-version.json',
+})
 ```
 
 ## License
